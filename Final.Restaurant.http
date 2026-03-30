@@ -1,0 +1,6 @@
+@Final.Restaurant_HostAddress = http://localhost:7195
+
+GET {{Final.Restaurant_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
